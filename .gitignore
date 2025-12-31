@@ -1,0 +1,10 @@
+**/*.classpath
+**/*.project
+*.7z
+**/target
+**/.mvn
+**/mvnw*
+**/.settings
+**/.classpath
+**/bin
+**/*.log*
